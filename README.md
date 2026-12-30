@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Samuel Wilkens
 
-<!--
-**Zikeaj/Zikeaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a programming student learning Java and building small projects as I grow my skills.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java fundamentals
+- Loops, methods, arrays, and object-oriented programming
+- Using Git and GitHub to share my work
+
+## Projects
+
+I work on small Java programs to practice programming fundamentals. You can [browse my repositories](https://github.com/Zikeaj?tab=repositories) to see what I've published.
